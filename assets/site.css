@@ -1,0 +1,45 @@
+/* Kaichan Studio サポートサイト共通スタイル。ロゴのインディゴ／コーラルとドット書体 */
+:root{
+  --bg:#F4F4F8; --surface:#FFFFFF; --fg:#17182E; --muted:#565873; --line:#DEDFEA;
+  --indigo:#23255A; --coral:#E84B38; --link:#2E3190;
+  --on-indigo:#FFFFFF; --on-indigo-muted:#B4B6E0; --coral-on-indigo:#FF8A7A;
+  --font-pixel:"DotGothic16","Zen Kaku Gothic New",system-ui,sans-serif;
+  --font-body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--bg:#121327;--surface:#1B1C36;--fg:#ECECF6;--muted:#A3A5C4;--line:#2E3054;--coral:#FF6B57;--link:#AEB2FF;color-scheme:dark}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:16px;line-height:1.85}
+a{color:var(--link)}
+a:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.band{background:var(--indigo);color:var(--on-indigo)}
+.band .wrap{display:flex;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+.band a.brand{display:flex;align-items:center;text-decoration:none}
+.band img.logo{height:36px;width:auto;image-rendering:pixelated;display:block}
+.hero{background:var(--indigo);color:var(--on-indigo);padding-block:56px 64px}
+.hero img{width:min(320px,80%);image-rendering:pixelated;display:block}
+.hero p{color:var(--on-indigo-muted);margin:20px 0 0;max-width:34em}
+.app-head{display:flex;align-items:center;gap:16px;margin-top:36px}
+.app-head img{width:72px;height:72px;border-radius:22.4%;border:1px solid var(--line);flex:none}
+.app-head strong{display:block;font-size:20px;line-height:1.4}
+.app-head span{color:var(--muted);font-size:14px}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:22px 0 0;border-bottom:1px solid var(--line)}
+nav.tabs a{padding:8px 14px;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;margin-bottom:-1px}
+nav.tabs a[aria-current="page"]{color:var(--fg);border-color:var(--coral);font-weight:700}
+main{padding-block:8px 72px}
+h1,h2{font-family:var(--font-pixel);font-weight:400;line-height:1.35;text-wrap:balance}
+h1{font-size:30px;margin:32px 0 12px}
+h2{font-size:20px;margin:36px 0 8px}
+p{margin:0 0 14px;white-space:pre-wrap}
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-top:12px}
+.contact .mail{font-family:ui-monospace,Menlo,monospace;font-size:17px;user-select:all;word-break:break-all}
+.contact small{display:block;color:var(--muted);margin-top:6px}
+ul.apps{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
+ul.apps a{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--fg)}
+ul.apps a:hover{border-color:var(--muted)}
+ul.apps img{width:56px;height:56px;border-radius:22.4%;flex:none}
+ul.apps span{color:var(--muted);font-size:14px;display:block}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer .wrap{padding-block:24px;display:flex;align-items:center;gap:10px}
+footer img{width:14px;height:14px;image-rendering:pixelated}
